@@ -213,4 +213,4 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
   ${kR}
   ${CR}
   ${wR}
-`,OR.appendChild(AR);var jR=document.createElement(`div`);jR.className=`widget-container w-full h-full`,OR.appendChild(jR),Li(xR,{target:jR,props:{botId:ER}});function MR(e){if(!e||typeof e!=`object`)return;let t=e,n=t.config&&typeof t.config==`object`?t.config:t;_l.setLiveConfig(n)}window.updateChatWidget=MR,window.addEventListener(`message`,e=>{e.data&&e.data.type===`WIDGET_LIVE_PREVIEW`&&MR(e.data.payload)}),window.previewNotificationSound=e=>{ZI(e)}})();
+`,OR.appendChild(AR);var jR=document.createElement(`div`);jR.className=`widget-container w-full h-full`,OR.appendChild(jR),Li(xR,{target:jR,props:{botId:ER}});function MR(e){if(!e||typeof e!=`object`)return;let t=e,n=t.config&&typeof t.config==`object`?t.config:t;_l.setLiveConfig(n)}window.updateChatWidget=MR,window.addEventListener(`message`,e=>{e.data&&e.data.type===`WIDGET_LIVE_PREVIEWl`&&MR(e.data.payload)}),window.previewNotificationSound=e=>{ZI(e)}})();
